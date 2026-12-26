@@ -72,16 +72,6 @@ open "/Applications/FlipSheet.app"
 
 This removes the quarantine flag from this copy of FlipSheet only. It does not change the ad-hoc signature, disable Gatekeeper system-wide, or notarize the app. Use it only for a copy you trust. If you see “No such xattr”, the quarantine flag is already absent; just run the open line.
 
-### Build from source
-
-FlipSheet is a Swift package (Swift Package Manager) and does not require an `.xcodeproj`. Open `Package.swift` in an editor with Swift support, or from the project root run:
-
-~~~bash
-./tools/build_and_install.sh --no-install
-~~~
-
-This builds a signed macOS app at `build/FlipSheet.app` using the Apple Swift toolchain and the macOS SDK. `./tools/build_dmg.sh` packages that app as a DMG; `./tools/test_native.sh` runs the native checks.
-
 ### Quick start
 
 1. Open FlipSheet. Select a printer from the left panel, or use the Add Printer button to add or rediscover one. Press Refresh to check queues immediately. The gear button opens Settings.
@@ -203,16 +193,6 @@ open "/Applications/FlipSheet.app"
 ~~~
 
 这只会移除这份 FlipSheet 的隔离标记，不会改动临时签名，不会全局关闭 Gatekeeper，也不会让 App 变成已公证；请只对来自可信来源的副本使用。若提示「No such xattr」，说明隔离标记已经不存在，直接运行第二行 open 即可。
-
-### 从源码构建
-
-FlipSheet 是一个 Swift Package（Swift Package Manager），不需要 `.xcodeproj`。可以用支持 Swift 的编辑器打开 `Package.swift`，或在项目根目录运行：
-
-~~~bash
-./tools/build_and_install.sh --no-install
-~~~
-
-只要 macOS 自带的 Swift 工具链和 macOS SDK，就会生成签名的 `build/FlipSheet.app`。`./tools/build_dmg.sh` 可将其打包为 DMG；`./tools/test_native.sh` 运行原生自测。
 
 ### 快速使用
 
