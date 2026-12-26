@@ -6,8 +6,8 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 if [ -n "${1:-}" ]; then
   APP="$1"
-elif [ -d "$ROOT/build/DerivedData/Build/Products/Release/FlipSheet.app" ]; then
-  APP="$ROOT/build/DerivedData/Build/Products/Release/FlipSheet.app"
+elif [ -d "$ROOT/build/FlipSheet.app" ]; then
+  APP="$ROOT/build/FlipSheet.app"
 else
   APP="/Applications/FlipSheet.app"
 fi
