@@ -86,6 +86,6 @@ fi
 /usr/bin/hdiutil convert "$RW" -format UDZO -ov -o "$DMG" >/dev/null
 /usr/bin/codesign --force --sign - "$DMG"
 /usr/bin/hdiutil verify "$DMG" >/dev/null
-/usr/bin/shasum -a 256 "$DMG" | /usr/bin/awk '{print $1 "  " $2}' > "$DMG.sha256"
+/usr/bin/shasum -a 256 "$DMG" | /usr/bin/awk -v f="$(basename "$DMG")" '{print $1 "  " f}' > "$DMG.sha256"
 echo "DMG: $DMG"
 echo "SHA256: $(/usr/bin/awk '{print $1}' "$DMG.sha256")"
