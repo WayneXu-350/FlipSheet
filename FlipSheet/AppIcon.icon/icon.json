@@ -1,0 +1,69 @@
+{
+  "fill-specializations": [
+    {
+      "value": {
+        "linear-gradient": [
+          "extended-srgb:0.980,0.957,1.000,1.0",
+          "extended-srgb:0.882,0.984,0.957,1.0"
+        ]
+      }
+    },
+    {
+      "appearance": "dark",
+      "value": {
+        "linear-gradient": [
+          "extended-srgb:0.125,0.125,0.137,1.000",
+          "extended-srgb:0.031,0.031,0.039,1.000"
+        ]
+      }
+    }
+  ],
+  "groups": [
+    {
+      "name": "Flip arrows",
+      "layers": [
+        {
+          "name": "Flip forward",
+          "image-name-specializations": [
+            {
+              "value": "flip-forward-light.svg"
+            },
+            {
+              "appearance": "dark",
+              "value": "flip-forward-dark.svg"
+            }
+          ],
+          "glass": true
+        },
+        {
+          "name": "Flip back",
+          "image-name-specializations": [
+            {
+              "value": "flip-back-light.svg"
+            },
+            {
+              "appearance": "dark",
+              "value": "flip-back-dark.svg"
+            }
+          ],
+          "glass": true
+        }
+      ],
+      "lighting": "individual",
+      "specular": true,
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.42
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.3
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": [
+      "macOS"
+    ]
+  }
+}

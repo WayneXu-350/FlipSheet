@@ -1,0 +1,10 @@
+.DS_Store
+SESSION_SUMMARY.md
+build/
+dist/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+**/xcuserdata/
+*.xcuserstate
+.swiftpm/

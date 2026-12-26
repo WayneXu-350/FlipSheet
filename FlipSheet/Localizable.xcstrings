@@ -1,0 +1,3821 @@
+{
+  "sourceLanguage" : "zh-Hans",
+  "strings" : {
+    "\n\n未发送第 2 遍。排除问题后可以再次开始第 1 遍。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\n\nPass 2 was not sent. After resolving the issue you can start over with Pass 1."
+          }
+        }
+      }
+    },
+    "\n\n校准尚未完成；没有保存这次的结果。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\n\nCalibration was not completed; this result was not saved."
+          }
+        }
+      }
+    },
+    "\n\n校准确认中断，未继续发送测试页；没有保存这次的结果。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\n\nCalibration confirmation was interrupted; no further test pages were sent and this result was not saved."
+          }
+        }
+      }
+    },
+    "\n\n请先查看打印机队列；如果上一遍的任务仍在进行，请等它结束或取消，再重新点一次第 2 遍。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\n\nCheck the printer queue first. If the previous pass is still running, wait for it or cancel it, then click Pass 2 again."
+          }
+        }
+      }
+    },
+    "\n\n这次重新打印没有完成。检查纸张、打印机和队列后，可以再点一次「重新打印第 1 遍」。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\n\nThis reprint did not complete. Check the paper, printer, and queue, then you can click “Reprint Pass 1” again."
+          }
+        }
+      }
+    },
+    "  …  共 %@ 页" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "  …  %@ pages total"
+          }
+        }
+      }
+    },
+    "·" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "·"
+          }
+        }
+      }
+    },
+    "(lp 没返回错误信息)" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "(lp returned no error message)"
+          }
+        }
+      }
+    },
+    "%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@"
+          }
+        }
+      }
+    },
+    "%@ 页" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ pages"
+          }
+        }
+      }
+    },
+    "%@ 页 · 原文件不会被修改" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ pages · Original file will not be modified"
+          }
+        }
+      }
+    },
+    "%@ 页 PDF" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@-page PDF"
+          }
+        }
+      }
+    },
+    "%@第一张的版面预览" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ first-sheet layout preview"
+          }
+        }
+      }
+    },
+    "%@第一张预览" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ first-sheet preview"
+          }
+        }
+      }
+    },
+    "1 页" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1-up"
+          }
+        }
+      }
+    },
+    "2 页" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2-up"
+          }
+        }
+      }
+    },
+    "4 页" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "4-up"
+          }
+        }
+      }
+    },
+    "4 页一面的输出纸张方向：竖排版为 A4 纵向，横排版为 A4 横向，均为 2×2 网格。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Output paper direction for 4-up: Portrait uses A4 portrait; Landscape uses A4 landscape. Both use a 2×2 grid."
+          }
+        }
+      }
+    },
+    "4 页排版方向无效。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invalid 4-up sheet orientation."
+          }
+        }
+      }
+    },
+    "4 页版式" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "4-up layout"
+          }
+        }
+      }
+    },
+    "A4 横向 · 2×2" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A4 landscape · 2×2"
+          }
+        }
+      }
+    },
+    "A4 纵向 · 2×2" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A4 portrait · 2×2"
+          }
+        }
+      }
+    },
+    "add-printer 需要 2 个参数" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "add-printer requires 2 arguments"
+          }
+        }
+      }
+    },
+    "Canon TS3300：把纸竖着装进后托盘，打印面朝向你（平常的装纸方向）。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Canon TS3300: load paper vertically in the rear tray, print side facing you (the usual loading direction)."
+          }
+        }
+      }
+    },
+    "FlipSheet" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FlipSheet"
+          }
+        }
+      }
+    },
+    "FlipSheet %@ · 手动双面打印助手" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FlipSheet %@ · Manual Duplex"
+          }
+        }
+      }
+    },
+    "FlipSheet 的行为、校准与窗口" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FlipSheet behavior, calibration and window"
+          }
+        }
+      }
+    },
+    "GitHub · %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub · %@"
+          }
+        }
+      }
+    },
+    "GitHub 仓库地址格式不正确，应为「用户名/仓库名」。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invalid GitHub repository. Use the “owner/repository” format."
+          }
+        }
+      }
+    },
+    "GitHub 暂时限制了更新检查，请稍后再试。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub has temporarily rate-limited update checks. Try again later."
+          }
+        }
+      }
+    },
+    "GitHub 返回了错误（HTTP %@）。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub returned an error (HTTP %@)."
+          }
+        }
+      }
+    },
+    "HP Laser MFP 1139a：打印面朝上、顶边朝向打印机（HP 官方装纸方向）。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HP Laser MFP 1139a: print side up, top edge toward the printer (HP's official loading direction)."
+          }
+        }
+      }
+    },
+    "inspect 需要 1 个参数" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "inspect requires 1 argument"
+          }
+        }
+      }
+    },
+    "ippfind 返回错误" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ippfind returned an error"
+          }
+        }
+      }
+    },
+    "lpadmin 返回错误" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "lpadmin returned an error"
+          }
+        }
+      }
+    },
+    "lpstat 返回错误" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "lpstat returned an error"
+          }
+        }
+      }
+    },
+    "prepare 需要 2 到 4 个参数" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "prepare requires 2 to 4 arguments"
+          }
+        }
+      }
+    },
+    "prepare 需要 2 或 3 个参数" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "prepare requires 2 or 3 arguments"
+          }
+        }
+      }
+    },
+    "prepare-calibration 需要 4 个参数" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "prepare-calibration requires 4 arguments"
+          }
+        }
+      }
+    },
+    "print 需要 3 个参数" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "print requires 3 arguments"
+          }
+        }
+      }
+    },
+    "Release 缺少 SHA-256 校验信息，已取消更新。请把 DMG 和同名 .sha256 文件一起上传。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This release is missing SHA-256 verification data, so the update was cancelled. Upload the DMG together with a matching .sha256 file."
+          }
+        }
+      }
+    },
+    "reset-settings 需要 1 个参数" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "reset-settings requires 1 argument"
+          }
+        }
+      }
+    },
+    "save-settings 需要 4 个参数" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "save-settings requires 4 arguments"
+          }
+        }
+      }
+    },
+    "state 需要 1 个参数" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "state requires 1 argument"
+          }
+        }
+      }
+    },
+    "上一份测试任务已经结束或取消；必要时到「系统设置 → 打印机与扫描仪」查看。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The previous test job has finished or been cancelled; check “System Settings → Printers & Scanners” if needed."
+          }
+        }
+      }
+    },
+    "下次不用再校准；除非换了装纸方向或纸张，或打印结果不对。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No need to recalibrate unless you change paper orientation, paper, or print output is incorrect."
+          }
+        }
+      }
+    },
+    "下载后会校验 SHA-256 并核对应用签名；安装时 FlipSheet 会退出并自动重新打开。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "After downloading, FlipSheet verifies SHA-256 and checks the app signature; during installation, FlipSheet quits and reopens automatically."
+          }
+        }
+      }
+    },
+    "下载并安装更新" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download and Install Update"
+          }
+        }
+      }
+    },
+    "下载的更新包大小不对，可能没有下载完整，请重试。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The downloaded update package has the wrong size. The download may be incomplete; try again."
+          }
+        }
+      }
+    },
+    "不旋转" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No rotation"
+          }
+        }
+      }
+    },
+    "不是 2 或空白" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not 2 or blank"
+          }
+        }
+      }
+    },
+    "不用一张张重新叠页。第 2 遍的页序和方向已经自动算好——纸叠保持在一起，只做一次翻面。翻面方向不用自己判断，校准时软件会补偿。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No reloading one by one. Pass 2 order and rotation are already calculated. Keep the stack together and flip it once; no need to work out the direction — calibration compensates for it."
+          }
+        }
+      }
+    },
+    "两份 PDF 已生成" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Both PDFs Generated"
+          }
+        }
+      }
+    },
+    "两种偶页顺序都没有让背面出现「2」，这次校准没有保存。\n\n请退出校准，检查纸叠、A4 纸张和打印机设置，再换一张干净的纸重试。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neither even-page order put “2” on the back, so this calibration was not saved.\n\nQuit calibration, check the stack, the A4 paper, and printer settings, then try again with a clean sheet."
+          }
+        }
+      }
+    },
+    "两面都打完了" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Both sides are printed"
+          }
+        }
+      }
+    },
+    "中止" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abort"
+          }
+        }
+      }
+    },
+    "中间文件：%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intermediate files: %@"
+          }
+        }
+      }
+    },
+    "也可以先用服务商 App 添加到系统，再回到「本地」选择。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You can also add the printer to macOS with the provider's app, then pick it under Local."
+          }
+        }
+      }
+    },
+    "云端" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cloud"
+          }
+        }
+      }
+    },
+    "云端打印" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cloud Printing"
+          }
+        }
+      }
+    },
+    "云端打印机" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cloud Printer"
+          }
+        }
+      }
+    },
+    "云端打印机通常不会在局域网里广播，所以这里不会自动列出来。可以先用服务商 App 把它添加到 Mac，再到「本地」选择；也可以直接粘贴云服务给出的 ipp:// 或 ipps:// 地址，用 macOS 自带的 IPP Everywhere 驱动创建队列。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cloud printers usually do not advertise on the local network, so they are not listed here automatically. You can first add the printer to your Mac with the provider's app and then pick it under Local; or paste the ipp:// or ipps:// address from the cloud service to create a queue with the macOS built-in IPP Everywhere driver."
+          }
+        }
+      }
+    },
+    "任务 %@ · 等这一整遍完成，别提前取纸" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Job %@ · Wait for this whole pass to finish; don't take the paper out early"
+          }
+        }
+      }
+    },
+    "任务队列" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Print queue"
+          }
+        }
+      }
+    },
+    "保持整叠纸的顺序，像翻书页一样左右翻面，让空白页朝上。不要一张张翻，也不要上下翻。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep the stack in its original order and flip it sideways like a book page so the blank side is up. Do not flip sheets individually or top-to-bottom."
+          }
+        }
+      }
+    },
+    "倒序" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reverse"
+          }
+        }
+      }
+    },
+    "先校准 · 用 2 张 A4" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calibrate first · uses 2 A4 sheets"
+          }
+        }
+      }
+    },
+    "先检查，再重新打印" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check First, Then Reprint"
+          }
+        }
+      }
+    },
+    "先退出校准" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quit Calibration First"
+          }
+        }
+      }
+    },
+    "关闭" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close"
+          }
+        }
+      }
+    },
+    "再印另一个 PDF" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Print Another PDF"
+          }
+        }
+      }
+    },
+    "准备好后，点下面的按钮，再打印第 2 遍。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Once ready, use the button below to print Pass 2."
+          }
+        }
+      }
+    },
+    "出了点问题" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Something went wrong"
+          }
+        }
+      }
+    },
+    "刚才的 2 是倒着的，已自动校正并保存；不用再打印测试页。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The 2 was upside down. This has been corrected automatically and saved; no more test pages needed."
+          }
+        }
+      }
+    },
+    "刚才的背面不是 2 或没有印出字。下面将重新打印校准测试页：先印第 1 遍，按提示翻面后再印第 2 遍。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The back of the last sheet was not 2 or had nothing printed. Next, the calibration test will print again: Pass 1 first, then flip as prompted for Pass 2."
+          }
+        }
+      }
+    },
+    "刷新" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Refresh"
+          }
+        }
+      }
+    },
+    "剪贴板里没有找到可用的 IPP/AirPrint 地址。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No usable IPP/AirPrint address was found on the clipboard."
+          }
+        }
+      }
+    },
+    "原 PDF 没有被修改" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Original PDF was not modified"
+          }
+        }
+      }
+    },
+    "原来的打印方向正确" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The original print direction was correct"
+          }
+        }
+      }
+    },
+    "发现新版本 v%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New version v%@ is available"
+          }
+        }
+      }
+    },
+    "发现新版本 v%@。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New version v%@ is available."
+          }
+        }
+      }
+    },
+    "发送第 1 遍（奇数面）" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send Pass 1 (odd sides)"
+          }
+        }
+      }
+    },
+    "取消" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        }
+      }
+    },
+    "只支持 IPP/AirPrint 地址（ipp://、ipps://、http:// 或 https://），不支持 raw socket 队列。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Only IPP/AirPrint addresses (ipp://, ipps://, http://, or https://) are supported; raw socket queues are not."
+          }
+        }
+      }
+    },
+    "只生成两份 PDF" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generate Both PDFs"
+          }
+        }
+      }
+    },
+    "启动时与每 24 小时最多自动检查一次。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Checks automatically at launch and at most once every 24 hours."
+          }
+        }
+      }
+    },
+    "回到文件预览" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back to File Preview"
+          }
+        }
+      }
+    },
+    "在 Finder 中显示" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show in Finder"
+          }
+        }
+      }
+    },
+    "在 Finder 中显示输出" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show Output in Finder"
+          }
+        }
+      }
+    },
+    "在 GitHub 上查看" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "View on GitHub"
+          }
+        }
+      }
+    },
+    "在线" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Online"
+          }
+        }
+      }
+    },
+    "在线，不缺纸、不卡纸，也没有暂停或暂挂任务。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Online, with paper, no paper jam, and no paused or held jobs."
+          }
+        }
+      }
+    },
+    "填写名称和 IPP/AirPrint 地址。系统会用自带的 IPP Everywhere 驱动创建打印队列，不需要另装驱动。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter a name and an IPP/AirPrint address. The queue is created with the built-in IPP Everywhere driver — no extra driver needed."
+          }
+        }
+      }
+    },
+    "大号 2 正立，红色 TOP 条也在背面的顶部" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Large 2 is upright and the red TOP band is also at the top of the back"
+          }
+        }
+      }
+    },
+    "好" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "安装包中没有找到 FlipSheet.app。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No FlipSheet.app was found in the disk image."
+          }
+        }
+      }
+    },
+    "安装包的 build 号没有增加。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The build number in the update is not newer than the installed build."
+          }
+        }
+      }
+    },
+    "安装包的可执行文件缺失。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The executable inside the update package is missing."
+          }
+        }
+      }
+    },
+    "安装包的应用签名验证失败。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App signature verification failed for the update package."
+          }
+        }
+      }
+    },
+    "安装包缺少可执行文件。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The update package is missing its executable."
+          }
+        }
+      }
+    },
+    "完成" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Done"
+          }
+        }
+      }
+    },
+    "尚未检查更新。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No update check has been run yet."
+          }
+        }
+      }
+    },
+    "左右翻 · 空白页朝上" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flip sideways · blank side up"
+          }
+        }
+      }
+    },
+    "左右翻，让空白页朝上" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flip sideways, blank side up"
+          }
+        }
+      }
+    },
+    "已中止" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Canceled"
+          }
+        }
+      }
+    },
+    "已取消" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Canceled"
+          }
+        }
+      }
+    },
+    "已完成" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Completed"
+          }
+        }
+      }
+    },
+    "已左右翻好，打印第 2 遍 →" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flipped sideways — Print Pass 2 →"
+          }
+        }
+      }
+    },
+    "已提交，等待打印机…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Submitted; waiting for printer…"
+          }
+        }
+      }
+    },
+    "已暂停" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paused"
+          }
+        }
+      }
+    },
+    "已暂挂" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Held"
+          }
+        }
+      }
+    },
+    "已校准" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calibrated"
+          }
+        }
+      }
+    },
+    "已添加到系统 · 在线" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Added to system · Online"
+          }
+        }
+      }
+    },
+    "已添加到系统 · 离线" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Added to system · Offline"
+          }
+        }
+      }
+    },
+    "已经是最新版本。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You’re up to date."
+          }
+        }
+      }
+    },
+    "已自动把第 2 遍旋转 180°" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pass 2 was rotated 180° automatically"
+          }
+        }
+      }
+    },
+    "开始打印第 1 遍" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Print Pass 1"
+          }
+        }
+      }
+    },
+    "开始校准" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start Calibration"
+          }
+        }
+      }
+    },
+    "当前打印机" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Current printer"
+          }
+        }
+      }
+    },
+    "当前版本 %@（build %@）" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Current version %@ (build %@)"
+          }
+        }
+      }
+    },
+    "当前选择的打印机" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Current Printer"
+          }
+        }
+      }
+    },
+    "手动" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manual"
+          }
+        }
+      }
+    },
+    "手动双面 %@ — 第1遍" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manual duplex %@ — Pass 1"
+          }
+        }
+      }
+    },
+    "手动双面 %@ — 第2遍" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manual duplex %@ — Pass 2"
+          }
+        }
+      }
+    },
+    "手动双面打印助手" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manual Duplex Assistant"
+          }
+        }
+      }
+    },
+    "手动双面校准 — 第1遍（奇数页）" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manual duplex calibration — Pass 1 (odd sides)"
+          }
+        }
+      }
+    },
+    "手动双面校准（第%@次）— 第1遍（奇数页）" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manual duplex calibration (attempt %@) — Pass 1 (odd sides)"
+          }
+        }
+      }
+    },
+    "手动添加打印机" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add Printer Manually"
+          }
+        }
+      }
+    },
+    "打印任务 %@ 已%@，这一遍没有完成。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Print job %@ was %@; this pass did not finish."
+          }
+        }
+      }
+    },
+    "打印任务 %@ 已暂停。请到打印机队列中恢复或取消后重试。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Print job %@ is paused. Resume or cancel it in the printer queue and try again."
+          }
+        }
+      }
+    },
+    "打印任务 %@ 被暂挂。请到「系统设置 → 打印机与扫描仪」查看。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Print job %@ is held. Check System Settings → Printers & Scanners."
+          }
+        }
+      }
+    },
+    "打印机" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Printer"
+          }
+        }
+      }
+    },
+    "打印机名称（例如：书房打印机）" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Printer name (e.g. Study Printer)"
+          }
+        }
+      }
+    },
+    "打印机名称（可选）" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Printer name (optional)"
+          }
+        }
+      }
+    },
+    "打印机名称太长，请控制在 120 个字符以内。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Printer name is too long; keep it within 120 characters."
+          }
+        }
+      }
+    },
+    "打印机地址（例如：ipp://printer.local/ipp/print）" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Printer address (e.g. ipp://printer.local/ipp/print)"
+          }
+        }
+      }
+    },
+    "打印机校准" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Printer Calibration"
+          }
+        }
+      }
+    },
+    "打印设置" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Print settings"
+          }
+        }
+      }
+    },
+    "打开" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open"
+          }
+        }
+      }
+    },
+    "找不到 PDF：%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF not found: %@"
+          }
+        }
+      }
+    },
+    "找不到应用支持目录。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not find the Application Support directory."
+          }
+        }
+      }
+    },
+    "找不到打印队列：%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Print queue not found: %@"
+          }
+        }
+      }
+    },
+    "找不到系统命令：%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not find system command: %@"
+          }
+        }
+      }
+    },
+    "把整叠纸一起翻面，让空白面朝上。左右翻或上下翻都可以；App 校准会补偿页面方向。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flip the whole stack so the blank side is up. Left-right or top-bottom both work; app calibration compensates for page orientation."
+          }
+        }
+      }
+    },
+    "把整叠纸一起翻面，让空白面朝向你。左右翻或上下翻都可以；App 校准会补偿页面方向。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flip the whole stack together so the blank side faces you. Either left-right or top-bottom works; app calibration compensates for orientation."
+          }
+        }
+      }
+    },
+    "把整叠纸一起翻面；左右翻或上下翻都可以，校准会补偿页面方向。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flip the whole stack; left-right or top-bottom both work. Calibration will compensate for page orientation."
+          }
+        }
+      }
+    },
+    "把整叠纸翻回正面检查：第 1 页的背面应是第 2 页，而且文字方向一致。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flip the stack back face-up and check: the back of page 1 should be page 2, with text upright."
+          }
+        }
+      }
+    },
+    "把纸竖起来，使空白面朝向你。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stand the paper up so the blank side faces you."
+          }
+        }
+      }
+    },
+    "拖入 PDF，或点选选择文件" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drop a PDF here, or click to choose a file"
+          }
+        }
+      }
+    },
+    "按一下才会发送；现在还没有重新打印。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing is sent until you click; no reprint has started yet."
+          }
+        }
+      }
+    },
+    "按一下才会发送第 2 遍；不会重打第 1 遍。整叠没有翻好前不要按。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This sends Pass 2 only; it will not reprint Pass 1. Don't click until the stack is flipped."
+          }
+        }
+      }
+    },
+    "按原来装纸的方向放回进纸口，纸的顶边方向保持一致。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Put it back in the feeder in the original paper direction, keeping the top edges aligned the same way."
+          }
+        }
+      }
+    },
+    "按平时的方式装纸" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Load paper as usual"
+          }
+        }
+      }
+    },
+    "按这台打印机平常的方向装好纸。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Load the paper the usual way for this printer."
+          }
+        }
+      }
+    },
+    "按这台打印机平时装纸的方向，让空白面朝向打印面重新放纸。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reload the stack the same way you normally load this printer, with the blank side facing the print side."
+          }
+        }
+      }
+    },
+    "换装纸方向后可重新校准。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You can recalibrate after changing the paper orientation."
+          }
+        }
+      }
+    },
+    "排队中" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Queued"
+          }
+        }
+      }
+    },
+    "提交打印任务失败：\n%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Submitting print job failed:\n%@"
+          }
+        }
+      }
+    },
+    "搜索局域网打印机失败：%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Searching for network printers failed: %@"
+          }
+        }
+      }
+    },
+    "支持 2 页以上 · 原文件不会被修改" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supports 2+ page PDFs · Original file will not be modified"
+          }
+        }
+      }
+    },
+    "支持 ipp://、ipps://、http://、https://" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supports ipp://, ipps://, http://, https://"
+          }
+        }
+      }
+    },
+    "数字上下颠倒 / 页面转了 180°" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numbers are upside down / page rotated 180°"
+          }
+        }
+      }
+    },
+    "数字上下颠倒 / 页面转了 180°。选它即可完成校准。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The number is upside down / the page rotated 180°. Choose this to finish calibration."
+          }
+        }
+      }
+    },
+    "整叠对齐，左右翻面（像翻书页一样），让空白页朝上。不要上下翻。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep the stack aligned and flip it sideways (like turning a book page) so the blank side is up. Don’t flip it top-to-bottom."
+          }
+        }
+      }
+    },
+    "整叠拿起来，翻个面，放回去" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lift the whole stack and flip it over"
+          }
+        }
+      }
+    },
+    "整叠翻面" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flip stack"
+          }
+        }
+      }
+    },
+    "整叠翻面，不用重新排页" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flip the whole stack; no need to rearrange pages"
+          }
+        }
+      }
+    },
+    "文档" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Document"
+          }
+        }
+      }
+    },
+    "新打印机接通后会自动出现" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New printers will appear here automatically when connected"
+          }
+        }
+      }
+    },
+    "旋转 180°" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rotate 180°"
+          }
+        }
+      }
+    },
+    "旋转角度必须是数字。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rotation angle must be a number."
+          }
+        }
+      }
+    },
+    "无法下载更新：%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not download the update: %@"
+          }
+        }
+      }
+    },
+    "无法从 lp 的输出里识别任务编号：\n%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not recognize a job ID from lp output:\n%@"
+          }
+        }
+      }
+    },
+    "无法作为 PDF 打开：%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not open as PDF: %@"
+          }
+        }
+      }
+    },
+    "无法写入 PDF：%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not write PDF: %@"
+          }
+        }
+      }
+    },
+    "无法写入旋转后的第 2 遍 PDF。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not write the rotated Pass 2 PDF."
+          }
+        }
+      }
+    },
+    "无法创建 N-up PDF。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not create N-up PDF."
+          }
+        }
+      }
+    },
+    "无法创建更新日志。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not create the update log."
+          }
+        }
+      }
+    },
+    "无法创建空白页。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not create a blank page."
+          }
+        }
+      }
+    },
+    "无法启动更新安装：%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not start the update installation: %@"
+          }
+        }
+      }
+    },
+    "无法打开下载的安装包：%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not open the downloaded package: %@"
+          }
+        }
+      }
+    },
+    "无法生成校准 PDF。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not generate the calibration PDF."
+          }
+        }
+      }
+    },
+    "无法识别的任务编号：%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unknown job ID: %@"
+          }
+        }
+      }
+    },
+    "无法读取 PDF 第 %@ 页。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not read page %@ of the PDF."
+          }
+        }
+      }
+    },
+    "无法读取任务 %@ 的状态：\n%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not read the status of job %@:\n%@"
+          }
+        }
+      }
+    },
+    "无法读取第 2 遍 PDF 以旋转。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not read Pass 2 PDF for rotation."
+          }
+        }
+      }
+    },
+    "无法运行系统命令 %@：%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not run system command %@: %@"
+          }
+        }
+      }
+    },
+    "无法连接 GitHub，请检查网络后重试。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not connect to GitHub. Check your network and try again."
+          }
+        }
+      }
+    },
+    "更换 PDF" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Change PDF"
+          }
+        }
+      }
+    },
+    "更新包：%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Update package: %@"
+          }
+        }
+      }
+    },
+    "更新包校验失败，已取消更新。请重新下载或检查 Release 文件。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The update package failed verification, so the update was cancelled. Download it again or check the release files."
+          }
+        }
+      }
+    },
+    "更新包里的 FlipSheet 无效：%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The FlipSheet app in the update package is invalid: %@"
+          }
+        }
+      }
+    },
+    "更新失败：%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Update failed: %@"
+          }
+        }
+      }
+    },
+    "未校准" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not calibrated"
+          }
+        }
+      }
+    },
+    "未知引擎命令：%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unknown engine command: %@"
+          }
+        }
+      }
+    },
+    "本地" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Local"
+          }
+        }
+      }
+    },
+    "本地、云端或手动地址" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Local, cloud or manual address"
+          }
+        }
+      }
+    },
+    "查看更新…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "View Update…"
+          }
+        }
+      }
+    },
+    "查看第 1 遍 PDF" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "View Pass 1 PDF"
+          }
+        }
+      }
+    },
+    "查看第 2 遍 PDF" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "View Pass 2 PDF"
+          }
+        }
+      }
+    },
+    "校准 · 第 %@ 次" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calibration · Attempt %@"
+          }
+        }
+      }
+    },
+    "校准反馈只能是 0（正确）、1（倒置）或 2（错页/空白）。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calibration feedback must be 0 (correct), 1 (upside down), or 2 (wrong page/blank)."
+          }
+        }
+      }
+    },
+    "校准反馈只能是 1（正确）、2（倒置）或 3（错页/空白）。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calibration feedback must be 1 (correct), 2 (upside down), or 3 (wrong page/blank)."
+          }
+        }
+      }
+    },
+    "校准好了" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calibration complete"
+          }
+        }
+      }
+    },
+    "校准已保存；不用再打印测试页。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calibration is saved; no more test pages needed."
+          }
+        }
+      }
+    },
+    "校准成功" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calibration Successful"
+          }
+        }
+      }
+    },
+    "校准测试" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calibration test"
+          }
+        }
+      }
+    },
+    "校准设置仍可在主界面的「打印机校准」卡片里完成。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calibration can still be done from the “Printer Calibration” card on the main screen."
+          }
+        }
+      }
+    },
+    "检查" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Review"
+          }
+        }
+      }
+    },
+    "检查好了，重新打印第 1 遍" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Checked — Reprint Pass 1"
+          }
+        }
+      }
+    },
+    "检查更新" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check for Updates"
+          }
+        }
+      }
+    },
+    "检查更新失败：%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Update check failed: %@"
+          }
+        }
+      }
+    },
+    "横排版" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Landscape"
+          }
+        }
+      }
+    },
+    "正在下载…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloading…"
+          }
+        }
+      }
+    },
+    "正在下载更新…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloading update…"
+          }
+        }
+      }
+    },
+    "正在准备安装…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preparing to install…"
+          }
+        }
+      }
+    },
+    "正在准备安装更新…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preparing the update installation…"
+          }
+        }
+      }
+    },
+    "正在印背面。完成后会提示你检查：第 1 页的背面应该是第 2 页。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Printing the back side. Then you'll check: the back of page 1 should be page 2."
+          }
+        }
+      }
+    },
+    "正在向 GitHub 查询最新版本…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Checking GitHub for the latest version…"
+          }
+        }
+      }
+    },
+    "正在安装更新并重新启动…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installing the update and restarting…"
+          }
+        }
+      }
+    },
+    "正在打印" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Printing"
+          }
+        }
+      }
+    },
+    "正在打印校准测试 · 第 1 遍" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Printing calibration test · Pass 1"
+          }
+        }
+      }
+    },
+    "正在打印校准测试 · 第 2 遍" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Printing calibration test · Pass 2"
+          }
+        }
+      }
+    },
+    "正在打印第 1 遍（奇数页）" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Printing Pass 1 (odd sides)"
+          }
+        }
+      }
+    },
+    "正在打印第 2 遍（偶数页）" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Printing Pass 2 (even sides)"
+          }
+        }
+      }
+    },
+    "正在扫描附近的打印机…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scanning for nearby printers…"
+          }
+        }
+      }
+    },
+    "正在提交第 2 遍…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Submitting Pass 2…"
+          }
+        }
+      }
+    },
+    "正在校验下载的更新…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verifying the downloaded update…"
+          }
+        }
+      }
+    },
+    "正在校验更新…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verifying update…"
+          }
+        }
+      }
+    },
+    "正在检查…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Checking…"
+          }
+        }
+      }
+    },
+    "正在添加…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adding…"
+          }
+        }
+      }
+    },
+    "正在生成并提交第 1 遍…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generating and submitting Pass 1…"
+          }
+        }
+      }
+    },
+    "正在生成校准测试页…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generating calibration test page…"
+          }
+        }
+      }
+    },
+    "正在生成第 %@ 次校准测试页…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generating calibration test page (attempt %@)…"
+          }
+        }
+      }
+    },
+    "正在读取打印队列…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reading print queue…"
+          }
+        }
+      }
+    },
+    "正在重新启动…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restarting…"
+          }
+        }
+      }
+    },
+    "正序" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Forward"
+          }
+        }
+      }
+    },
+    "正面顶部有一条红色 TOP 条。翻到背面，对照下面的 3 个选项：" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The front side has a red TOP band. Flip it over and compare with these 3 options:"
+          }
+        }
+      }
+    },
+    "每 3 秒自动刷新打印机列表" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Refresh printer list every 3 seconds"
+          }
+        }
+      }
+    },
+    "每张纸每面两页，横向排版" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Two pages per sheet, landscape layout"
+          }
+        }
+      }
+    },
+    "每张纸每面四页，2×2 排版" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Four pages per sheet, 2×2 layout"
+          }
+        }
+      }
+    },
+    "每面" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pages per side"
+          }
+        }
+      }
+    },
+    "每面 %@ 页已自动缩小排版 · 整叠翻面，不用重新排页" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Multi-up: %@ pages per side, auto-shrunk · Flip the whole stack; no need to rearrange pages"
+          }
+        }
+      }
+    },
+    "每面一页" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 per page"
+          }
+        }
+      }
+    },
+    "每面多页仍按“两遍、整叠翻面”打印：2 页为横向排版，4 页为 2×2。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Multi-up still uses “two passes, flip the stack”: 2-up is landscape, 4-up is 2×2."
+          }
+        }
+      }
+    },
+    "每面多页仍按“两遍、整叠翻面”打印：2 页为横向排版；4 页为 2×2 网格，可选竖排版或横排版。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Multi-up still uses “two passes, flip the stack”: 2-up is landscape; 4-up is a 2×2 grid with Portrait or Landscape layout."
+          }
+        }
+      }
+    },
+    "每面打印页数" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pages per side"
+          }
+        }
+      }
+    },
+    "每面页数只支持 1、2 或 4 页。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pages per side must be 1, 2, or 4."
+          }
+        }
+      }
+    },
+    "没有发现新的网络打印机。请确认打印机已开机并连接到同一个局域网，或切到「云端」「手动」填写地址。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No new network printers found. Make sure the printer is on and on the same local network, or use Cloud or Manual to enter an address."
+          }
+        }
+      }
+    },
+    "没有发送给打印机。可以查看这两份中间文件，或在连接到打印机后回到主窗口点「开始打印第 1 遍」。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing was sent to the printer. You can inspect the two intermediate files, or return to the main window and click “Print Pass 1” once the printer is connected."
+          }
+        }
+      }
+    },
+    "没有找到可用的打印队列。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No available print queue was found."
+          }
+        }
+      }
+    },
+    "没有找到打印队列。请在系统设置里检查后刷新。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No print queues found. Check System Settings, then Refresh."
+          }
+        }
+      }
+    },
+    "没有收到打印任务编号。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No print job ID was returned."
+          }
+        }
+      }
+    },
+    "没有收到排版结果。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No layout result was received."
+          }
+        }
+      }
+    },
+    "没有权限替换当前应用。请把 FlipSheet 放到「应用程序」文件夹后再试。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No permission to replace the current app. Move FlipSheet to the Applications folder and try again."
+          }
+        }
+      }
+    },
+    "没有生成校准测试页。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No calibration test page was generated."
+          }
+        }
+      }
+    },
+    "没有选择打印机。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No printer selected."
+          }
+        }
+      }
+    },
+    "添加" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add"
+          }
+        }
+      }
+    },
+    "添加到系统" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add to System"
+          }
+        }
+      }
+    },
+    "添加到系统后，云端打印机会出现在「本地」列表。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "After it is added to the system, the cloud printer will appear in Local."
+          }
+        }
+      }
+    },
+    "添加打印机" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add Printer"
+          }
+        }
+      }
+    },
+    "添加打印机失败：%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adding the printer failed: %@"
+          }
+        }
+      }
+    },
+    "添加打印机方式" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add Printer Method"
+          }
+        }
+      }
+    },
+    "清除这台打印机的校准记录" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear this printer’s calibration record"
+          }
+        }
+      }
+    },
+    "版本不一致（Release 为 %@，安装包里是 %@）。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version mismatch (release is %@, package is %@)."
+          }
+        }
+      }
+    },
+    "用 2 张 A4 纸，第 1 遍翻面后再印第 2 遍。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use 2 sheets of A4. Flip the stack after Pass 1, then print Pass 2."
+          }
+        }
+      }
+    },
+    "用 2 张 A4 纸校准这台打印机" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calibrate this printer with 2 sheets of A4"
+          }
+        }
+      }
+    },
+    "用法：native engine <command> [arguments]" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usage: native engine <command> [arguments]"
+          }
+        }
+      }
+    },
+    "用法不变：选 PDF → 开始第 1 遍 → 整叠翻面 → 点一下立即打印第 2 遍。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Same workflow: choose a PDF → Print Pass 1 → Flip the stack → click to print Pass 2 immediately."
+          }
+        }
+      }
+    },
+    "界面与行为" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interface and Behavior"
+          }
+        }
+      }
+    },
+    "省纸排版" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paper-saving layout"
+          }
+        }
+      }
+    },
+    "看正面印着大号「1」的那张纸的背面" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Look at the back of the sheet whose front has a large “1”"
+          }
+        }
+      }
+    },
+    "离线" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Offline"
+          }
+        }
+      }
+    },
+    "稍后" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Later"
+          }
+        }
+      }
+    },
+    "空白" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blank"
+          }
+        }
+      }
+    },
+    "竖排版" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Portrait"
+          }
+        }
+      }
+    },
+    "第 1 遍" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pass 1"
+          }
+        }
+      }
+    },
+    "第 1 遍 · 奇数页" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pass 1 · Odd pages"
+          }
+        }
+      }
+    },
+    "第 1 遍 → 已出纸" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pass 1 → Printed"
+          }
+        }
+      }
+    },
+    "第 1 遍已完成" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pass 1 complete"
+          }
+        }
+      }
+    },
+    "第 1 页背面 = 第 2 页" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back of page 1 = page 2"
+          }
+        }
+      }
+    },
+    "第 2 遍" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pass 2"
+          }
+        }
+      }
+    },
+    "第 2 遍 · 偶数页" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pass 2 · Even pages"
+          }
+        }
+      }
+    },
+    "第 2 遍 %@ · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pass 2 %1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "第 2 遍 → 放回" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pass 2 → Reload"
+          }
+        }
+      }
+    },
+    "第一次装纸方向：%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paper loading direction (first pass): %@"
+          }
+        }
+      }
+    },
+    "等待打印机…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Waiting for printer…"
+          }
+        }
+      }
+    },
+    "等第 1 遍全部出完，按原顺序取下整叠纸，不要打乱。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wait until Pass 1 has finished, then pick up the whole stack in the original order without mixing sheets."
+          }
+        }
+      }
+    },
+    "等第一面全部出完，按原顺序取下整叠纸，不要打乱。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wait until the first side finishes, then take off the whole stack in the original order without mixing sheets."
+          }
+        }
+      }
+    },
+    "答案不对也不要重新排纸。点对应选项，软件会调整第 2 遍的页序或旋转，自动再试一次。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No need to rearrange paper. Choose an option and the app will adjust Pass 2 order or rotation and retry automatically."
+          }
+        }
+      }
+    },
+    "粘贴剪贴板地址" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste Clipboard Address"
+          }
+        }
+      }
+    },
+    "系统显示「%@」当前离线。请打开电源并确认连接，然后点刷新。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The system reports “%@” is offline. Turn on the printer and check the connection, then click Refresh."
+          }
+        }
+      }
+    },
+    "系统显示「%@」当前离线（%@）。请先打开打印机并确认连接后重试。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The system reports “%@” is offline (%@). Turn on the printer and check the connection, then try again."
+          }
+        }
+      }
+    },
+    "系统没有保存新打印队列，请检查打印机地址后重试。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The system did not keep the new print queue. Check the printer address and try again."
+          }
+        }
+      }
+    },
+    "纸张" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paper"
+          }
+        }
+      }
+    },
+    "纸张大小为 A4，缩放 %@；关闭小册子、双面打印和驱动自带的每张多页。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paper size A4 and scale %@; turn off booklets, double-sided printing, and the driver’s own pages-per-sheet setting."
+          }
+        }
+      }
+    },
+    "纸的上边朝上，靠 Canon 后托盘的右边放好（和第一次装纸的方向一致）。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "With the top edge up, place the stack against the right side of the Canon rear tray (same direction as when you first loaded it)."
+          }
+        }
+      }
+    },
+    "结果不对，重新校准" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Result Is Wrong — Recalibrate"
+          }
+        }
+      }
+    },
+    "网络打印机" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Network Printer"
+          }
+        }
+      }
+    },
+    "翻好了，立即打印第 2 遍 →" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flipped — print Pass 2 now →"
+          }
+        }
+      }
+    },
+    "翻整叠纸" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flip the stack"
+          }
+        }
+      }
+    },
+    "背面是 2，但倒着" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back is 2, upside down"
+          }
+        }
+      }
+    },
+    "背面是 2，方向正" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back is 2, upright"
+          }
+        }
+      }
+    },
+    "背面是别的数字，或者没有印出字" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A different number, or nothing printed"
+          }
+        }
+      }
+    },
+    "背面是别的数字或空白；只有这种情况才需要重新打印。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The back shows a different number or is blank; print again only in this case."
+          }
+        }
+      }
+    },
+    "自动排版" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auto Layout"
+          }
+        }
+      }
+    },
+    "自动检查更新" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatically Check for Updates"
+          }
+        }
+      }
+    },
+    "至少 2 张 A4，纸叠对齐，没有卷曲、折角或已打印过的纸。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "At least 2 sheets of A4, aligned, with no curl, folded corners, or reused paper."
+          }
+        }
+      }
+    },
+    "让空白面朝上，纸的顶边朝向打印机，放回 HP 的进纸口。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Place the stack blank side up with the top edge toward the printer, back into the HP input tray."
+          }
+        }
+      }
+    },
+    "设置" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings"
+          }
+        }
+      }
+    },
+    "请先在上方选择 2 页以上的 PDF" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a PDF with 2 or more pages above first"
+          }
+        }
+      }
+    },
+    "请先完成当前的打印任务，再安装更新。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finish the current print job before installing the update."
+          }
+        }
+      }
+    },
+    "请勿在打印过程中取纸。等这一遍整叠全部出完，再按下一步翻面。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Do not remove the paper while printing. Wait until the whole stack comes out, then flip it for the next step."
+          }
+        }
+      }
+    },
+    "请给这台打印机起一个名字。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Give this printer a name."
+          }
+        }
+      }
+    },
+    "请输入有效的打印机地址，例如 ipp://printer.local/ipp/print" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter a valid printer address, e.g. ipp://printer.local/ipp/print"
+          }
+        }
+      }
+    },
+    "请选择 PDF 文件（.pdf）。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Please choose a PDF file (.pdf)."
+          }
+        }
+      }
+    },
+    "读取打印队列失败：%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Failed to read print queue: %@"
+          }
+        }
+      }
+    },
+    "软件更新" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Software Update"
+          }
+        }
+      }
+    },
+    "还没校准" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not calibrated yet"
+          }
+        }
+      }
+    },
+    "这个 GitHub 仓库还没有发布可下载的版本。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This GitHub repository has not published a downloadable release yet."
+          }
+        }
+      }
+    },
+    "这个 PDF 只有 %@ 页，不需要手动双面；直接用普通的单面打印即可。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This PDF has only %@ pages and does not need manual duplex; just use normal single-sided printing."
+          }
+        }
+      }
+    },
+    "这个 PDF 只有 1 页，不需要手动双面。请直接用普通的单面打印。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This PDF has only 1 page and doesn't need duplex. Just use normal single-sided printing."
+          }
+        }
+      }
+    },
+    "这个 PDF 有密码保护，请先解锁后再试。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This PDF is password-protected. Unlock it first and try again."
+          }
+        }
+      }
+    },
+    "这个 Release 的版本号或内容无法识别，不能用于更新。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The release version or content could not be recognized, so it cannot be used for an update."
+          }
+        }
+      }
+    },
+    "这个 Release 里没有可用的 DMG 安装包。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This release has no DMG installer available."
+          }
+        }
+      }
+    },
+    "这个版本没有附更新说明。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This version has no release notes."
+          }
+        }
+      }
+    },
+    "这台「%@」以后会自动套用：第 2 遍 %@ · %@。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This “%1$@” will now apply automatically: Pass 2 %2$@ · %3$@."
+          }
+        }
+      }
+    },
+    "这台打印机当前离线" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This printer is currently offline"
+          }
+        }
+      }
+    },
+    "这台打印机还没校准" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This printer has not been calibrated"
+          }
+        }
+      }
+    },
+    "这台打印机还没校准，这份是临时的默认排版。校准后会自动改用正确的页序。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This printer is not calibrated; this uses the temporary default layout. Calibration will use the correct page order automatically."
+          }
+        }
+      }
+    },
+    "这次 4 种排版都没有对上，未保存校准。\n\n请退出校准，确认第 1 遍纸已按提示放好且能看到大号「1」。翻纸时整叠一起翻，保持纸张同向，再试一次。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "None of the 4 layouts matched, so calibration was not saved.\n\nQuit calibration, make sure the Pass 1 paper is loaded as instructed and shows a large “1”. Flip the whole stack together, keep pages aligned, and try again."
+          }
+        }
+      }
+    },
+    "这次会重新印第 1、3 页，翻面后再印第 2、4 页。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This reprint will print pages 1 and 3, then pages 2 and 4 after you flip the stack."
+          }
+        }
+      }
+    },
+    "这次还没有校准。背面/页序不对时，请先校准后再印。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This printer isn’t calibrated. If the back/page order is wrong, calibrate before printing."
+          }
+        }
+      }
+    },
+    "退出校准" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quit Calibration"
+          }
+        }
+      }
+    },
+    "选「方向正」或「倒着」会立即保存校准并显示成功；只有选第三项，才会先检查、再重新打印。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choosing “Back is 2, upright” or “Back is 2, upside down” saves calibration and shows success immediately. Only the third option asks you to check and print again."
+          }
+        }
+      }
+    },
+    "选好 PDF 后，这里会显示两遍页序。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The two-pass page order will appear here after you choose a PDF."
+          }
+        }
+      }
+    },
+    "选择 PDF 后开始" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a PDF to start"
+          }
+        }
+      }
+    },
+    "选择文件失败：%@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not choose the file: %@"
+          }
+        }
+      }
+    },
+    "重新打印前，请确认" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Before reprinting, please check"
+          }
+        }
+      }
+    },
+    "重新扫描" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rescan"
+          }
+        }
+      }
+    },
+    "重新校准" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recalibrate"
+          }
+        }
+      }
+    },
+    "重置窗口大小" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset Window Size"
+          }
+        }
+      }
+    },
+    "重试下载并安装" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retry Download and Install"
+          }
+        }
+      }
+    },
+    "附近的打印机" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nearby printers"
+          }
+        }
+      }
+    },
+    "附近的网络打印机" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nearby network printer"
+          }
+        }
+      }
+    },
+    "默认" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Default"
+          }
+        }
+      }
+    },
+    "检查更新…" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check for Updates…"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
